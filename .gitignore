@@ -1,0 +1,52 @@
+# Windows
+Thumbs.db
+*.bat
+*.cmd
+# Office
+~
+*.tmp
+~$*.docx
+~$*.xlsx
+~$*.pptx
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+# IDE
+.idea/
+.vscode/
+*.suo
+*.swp
+*.swo
+# Personal workflow scripts
+branch.txt
+cmd.txt
+
+# Large PDFs (exceeds GitHub 100MB limit)
+信号与系统/考试内容（重点看）/信号与系统.pdf
+信号与系统/教材/信号与系统.pdf
+
+# 本地隐私原稿（保留本地，不上传 GitHub）
+/人工智能/教材/
+/人工智能基础与应用/人工智能期末大作业_手写数字识别.pdf
+/大学英语1/课上presentation.pdf
+# 查重报告单含个人成绩/隐私：按文件名全局忽略，课程目录改名后仍生效
+查重_简洁报告单_个人理财报告.pdf
+/multisim实践周/*.zip
+/单片机实践周/*.zip
+
+# Keil MDK 编译产物（构建时自动生成，不提交；.uvprojx 工程文件与启动代码除外）
+**/MDK-ARM/*
+!**/MDK-ARM/*.uvprojx
+!**/MDK-ARM/startup_*.s
+# 本地源码备份/重构留档（仅本地保留，不提交）
+*.bak
+*.orig
+/单片机实践周/_backup/
+
+# 打赏收款码已迁移至 docs/reward（根目录打赏文件夹不再上传）
+/打赏/
+
+# 预览工具缓存
+.preview/

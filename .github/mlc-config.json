@@ -1,0 +1,20 @@
+ {
+  "_comment": "Markdown link check config for gaurav-nelson/github-action-markdown-link-check",
+  "ignorePatterns": [
+    {
+      "pattern": "^https?://localhost"
+    },
+    {
+      "pattern": "^https?://github.com"
+    },
+    {
+      "pattern": "\\.docx?$"
+    },
+    {
+      "pattern": "\\.pdf$"
+    },
+    {
+      "pattern": "\\.zip$"
+    }
+  ]
+}
