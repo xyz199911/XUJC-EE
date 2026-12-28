@@ -1,0 +1,65 @@
+使用设备: cpu
+CNN(
+  (conv1): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (conv2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (pool): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (relu): ReLU()
+  (flatten): Flatten(start_dim=1, end_dim=-1)
+  (fc1): Linear(in_features=3136, out_features=128, bias=True)
+  (fc2): Linear(in_features=128, out_features=10, bias=True)
+)
+可训练参数量: 421,642
+Epoch [1/10], Step [200/938], Loss: 0.8733
+Epoch [1/10], Step [400/938], Loss: 0.4947
+Epoch [1/10], Step [600/938], Loss: 0.4047
+Epoch [1/10], Step [800/938], Loss: 0.3667
+Epoch [1/10] 训练损失: 0.5081 测试准确率: 85.95% 用时: 25.3s
+Epoch [2/10], Step [200/938], Loss: 0.3250
+Epoch [2/10], Step [400/938], Loss: 0.3189
+Epoch [2/10], Step [600/938], Loss: 0.3089
+Epoch [2/10], Step [800/938], Loss: 0.3002
+Epoch [2/10] 训练损失: 0.3096 测试准确率: 89.48% 用时: 24.7s
+Epoch [3/10], Step [200/938], Loss: 0.2614
+Epoch [3/10], Step [400/938], Loss: 0.2627
+Epoch [3/10], Step [600/938], Loss: 0.2673
+Epoch [3/10], Step [800/938], Loss: 0.2646
+Epoch [3/10] 训练损失: 0.2622 测试准确率: 89.32% 用时: 24.8s
+Epoch [4/10], Step [200/938], Loss: 0.2347
+Epoch [4/10], Step [400/938], Loss: 0.2366
+Epoch [4/10], Step [600/938], Loss: 0.2328
+Epoch [4/10], Step [800/938], Loss: 0.2227
+Epoch [4/10] 训练损失: 0.2311 测试准确率: 90.39% 用时: 25.2s
+Epoch [5/10], Step [200/938], Loss: 0.2118
+Epoch [5/10], Step [400/938], Loss: 0.2001
+Epoch [5/10], Step [600/938], Loss: 0.2076
+Epoch [5/10], Step [800/938], Loss: 0.2050
+Epoch [5/10] 训练损失: 0.2073 测试准确率: 91.19% 用时: 24.4s
+Epoch [6/10], Step [200/938], Loss: 0.1836
+Epoch [6/10], Step [400/938], Loss: 0.1937
+Epoch [6/10], Step [600/938], Loss: 0.1905
+Epoch [6/10], Step [800/938], Loss: 0.1818
+Epoch [6/10] 训练损失: 0.1881 测试准确率: 91.25% 用时: 24.5s
+Epoch [7/10], Step [200/938], Loss: 0.1650
+Epoch [7/10], Step [400/938], Loss: 0.1647
+Epoch [7/10], Step [600/938], Loss: 0.1789
+Epoch [7/10], Step [800/938], Loss: 0.1730
+Epoch [7/10] 训练损失: 0.1699 测试准确率: 91.60% 用时: 25.9s
+Epoch [8/10], Step [200/938], Loss: 0.1442
+Epoch [8/10], Step [400/938], Loss: 0.1507
+Epoch [8/10], Step [600/938], Loss: 0.1577
+Epoch [8/10], Step [800/938], Loss: 0.1613
+Epoch [8/10] 训练损失: 0.1548 测试准确率: 92.03% 用时: 25.9s
+Epoch [9/10], Step [200/938], Loss: 0.1456
+Epoch [9/10], Step [400/938], Loss: 0.1344
+Epoch [9/10], Step [600/938], Loss: 0.1360
+Epoch [9/10], Step [800/938], Loss: 0.1440
+Epoch [9/10] 训练损失: 0.1397 测试准确率: 92.20% 用时: 26.0s
+Epoch [10/10], Step [200/938], Loss: 0.1223
+Epoch [10/10], Step [400/938], Loss: 0.1195
+Epoch [10/10], Step [600/938], Loss: 0.1322
+Epoch [10/10], Step [800/938], Loss: 0.1294
+Epoch [10/10] 训练损失: 0.1255 测试准确率: 92.24% 用时: 24.7s
+模型已保存至: checkpoints/cnn_model.pth
+CNN 最终测试准确率: 92.24%
+重新加载后的准确率: 92.24%
+训练总用时: 251.4s

@@ -1,0 +1,21 @@
+使用设备: cpu
+SimpleNN(
+  (flatten): Flatten(start_dim=1, end_dim=-1)
+  (fc1): Linear(in_features=784, out_features=128, bias=True)
+  (relu): ReLU()
+  (fc2): Linear(in_features=128, out_features=64, bias=True)
+  (fc3): Linear(in_features=64, out_features=10, bias=True)
+)
+Epoch [1/1], Step [100/938], Loss: 1.0905
+Epoch [1/1], Step [200/938], Loss: 0.5802
+Epoch [1/1], Step [300/938], Loss: 0.5187
+Epoch [1/1], Step [400/938], Loss: 0.5002
+Epoch [1/1], Step [500/938], Loss: 0.4508
+Epoch [1/1], Step [600/938], Loss: 0.4253
+Epoch [1/1], Step [700/938], Loss: 0.4231
+Epoch [1/1], Step [800/938], Loss: 0.4397
+Epoch [1/1], Step [900/938], Loss: 0.4162
+训练完成!
+测试集准确率: 84.83%
+测试集准确率: 84.83%
+重新加载后的准确率: 84.83%

@@ -1,0 +1,102 @@
+使用设备: cpu
+SimpleNN(
+  (flatten): Flatten(start_dim=1, end_dim=-1)
+  (fc1): Linear(in_features=784, out_features=128, bias=True)
+  (relu): ReLU()
+  (fc2): Linear(in_features=128, out_features=64, bias=True)
+  (fc3): Linear(in_features=64, out_features=10, bias=True)
+)
+Epoch [1/10], Step [100/938], Loss: 1.0905
+Epoch [1/10], Step [200/938], Loss: 0.5802
+Epoch [1/10], Step [300/938], Loss: 0.5187
+Epoch [1/10], Step [400/938], Loss: 0.5002
+Epoch [1/10], Step [500/938], Loss: 0.4508
+Epoch [1/10], Step [600/938], Loss: 0.4253
+Epoch [1/10], Step [700/938], Loss: 0.4231
+Epoch [1/10], Step [800/938], Loss: 0.4397
+Epoch [1/10], Step [900/938], Loss: 0.4162
+Epoch [2/10], Step [100/938], Loss: 0.3809
+Epoch [2/10], Step [200/938], Loss: 0.3782
+Epoch [2/10], Step [300/938], Loss: 0.3917
+Epoch [2/10], Step [400/938], Loss: 0.3646
+Epoch [2/10], Step [500/938], Loss: 0.3735
+Epoch [2/10], Step [600/938], Loss: 0.3615
+Epoch [2/10], Step [700/938], Loss: 0.3562
+Epoch [2/10], Step [800/938], Loss: 0.3723
+Epoch [2/10], Step [900/938], Loss: 0.3613
+Epoch [3/10], Step [100/938], Loss: 0.3240
+Epoch [3/10], Step [200/938], Loss: 0.3446
+Epoch [3/10], Step [300/938], Loss: 0.3296
+Epoch [3/10], Step [400/938], Loss: 0.3407
+Epoch [3/10], Step [500/938], Loss: 0.3290
+Epoch [3/10], Step [600/938], Loss: 0.3292
+Epoch [3/10], Step [700/938], Loss: 0.3289
+Epoch [3/10], Step [800/938], Loss: 0.3317
+Epoch [3/10], Step [900/938], Loss: 0.3331
+Epoch [4/10], Step [100/938], Loss: 0.3104
+Epoch [4/10], Step [200/938], Loss: 0.3097
+Epoch [4/10], Step [300/938], Loss: 0.3099
+Epoch [4/10], Step [400/938], Loss: 0.3088
+Epoch [4/10], Step [500/938], Loss: 0.2913
+Epoch [4/10], Step [600/938], Loss: 0.3179
+Epoch [4/10], Step [700/938], Loss: 0.3046
+Epoch [4/10], Step [800/938], Loss: 0.2977
+Epoch [4/10], Step [900/938], Loss: 0.2998
+Epoch [5/10], Step [100/938], Loss: 0.2810
+Epoch [5/10], Step [200/938], Loss: 0.2863
+Epoch [5/10], Step [300/938], Loss: 0.2935
+Epoch [5/10], Step [400/938], Loss: 0.2858
+Epoch [5/10], Step [500/938], Loss: 0.2942
+Epoch [5/10], Step [600/938], Loss: 0.2906
+Epoch [5/10], Step [700/938], Loss: 0.2833
+Epoch [5/10], Step [800/938], Loss: 0.2867
+Epoch [5/10], Step [900/938], Loss: 0.2865
+Epoch [6/10], Step [100/938], Loss: 0.2784
+Epoch [6/10], Step [200/938], Loss: 0.2724
+Epoch [6/10], Step [300/938], Loss: 0.2652
+Epoch [6/10], Step [400/938], Loss: 0.2794
+Epoch [6/10], Step [500/938], Loss: 0.2733
+Epoch [6/10], Step [600/938], Loss: 0.2445
+Epoch [6/10], Step [700/938], Loss: 0.2720
+Epoch [6/10], Step [800/938], Loss: 0.2698
+Epoch [6/10], Step [900/938], Loss: 0.2749
+Epoch [7/10], Step [100/938], Loss: 0.2616
+Epoch [7/10], Step [200/938], Loss: 0.2563
+Epoch [7/10], Step [300/938], Loss: 0.2672
+Epoch [7/10], Step [400/938], Loss: 0.2528
+Epoch [7/10], Step [500/938], Loss: 0.2616
+Epoch [7/10], Step [600/938], Loss: 0.2543
+Epoch [7/10], Step [700/938], Loss: 0.2561
+Epoch [7/10], Step [800/938], Loss: 0.2611
+Epoch [7/10], Step [900/938], Loss: 0.2403
+Epoch [8/10], Step [100/938], Loss: 0.2303
+Epoch [8/10], Step [200/938], Loss: 0.2434
+Epoch [8/10], Step [300/938], Loss: 0.2537
+Epoch [8/10], Step [400/938], Loss: 0.2427
+Epoch [8/10], Step [500/938], Loss: 0.2521
+Epoch [8/10], Step [600/938], Loss: 0.2510
+Epoch [8/10], Step [700/938], Loss: 0.2313
+Epoch [8/10], Step [800/938], Loss: 0.2643
+Epoch [8/10], Step [900/938], Loss: 0.2403
+Epoch [9/10], Step [100/938], Loss: 0.2361
+Epoch [9/10], Step [200/938], Loss: 0.2368
+Epoch [9/10], Step [300/938], Loss: 0.2271
+Epoch [9/10], Step [400/938], Loss: 0.2372
+Epoch [9/10], Step [500/938], Loss: 0.2238
+Epoch [9/10], Step [600/938], Loss: 0.2347
+Epoch [9/10], Step [700/938], Loss: 0.2339
+Epoch [9/10], Step [800/938], Loss: 0.2407
+Epoch [9/10], Step [900/938], Loss: 0.2320
+Epoch [10/10], Step [100/938], Loss: 0.2081
+Epoch [10/10], Step [200/938], Loss: 0.2193
+Epoch [10/10], Step [300/938], Loss: 0.2111
+Epoch [10/10], Step [400/938], Loss: 0.2296
+Epoch [10/10], Step [500/938], Loss: 0.2300
+Epoch [10/10], Step [600/938], Loss: 0.2347
+Epoch [10/10], Step [700/938], Loss: 0.2345
+Epoch [10/10], Step [800/938], Loss: 0.2215
+Epoch [10/10], Step [900/938], Loss: 0.2257
+训练完成!
+测试集准确率: 88.35%
+测试集准确率: 88.35%
+重新加载后的准确率: 88.35%

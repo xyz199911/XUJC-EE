@@ -1,0 +1,227 @@
+{
+  "model": "SimpleNN",
+  "device": "cpu",
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "optimizer": "SGD(lr=0.01, momentum=0.9)",
+  "num_params": 109386,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5331,
+      "test_accuracy": 84.83
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3704,
+      "test_accuracy": 86.81
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3315,
+      "test_accuracy": 87.33
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3064,
+      "test_accuracy": 85.18
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2886,
+      "test_accuracy": 87.48
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.2697,
+      "test_accuracy": 88.1
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2564,
+      "test_accuracy": 88.39
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2448,
+      "test_accuracy": 87.99
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2337,
+      "test_accuracy": 88.02
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2243,
+      "test_accuracy": 88.35
+    }
+  ],
+  "final_accuracy": 88.35,
+  "total_train_seconds": 110.5,
+  "per_class_accuracy": [
+    {
+      "label": "T恤/上衣",
+      "accuracy": 79.3
+    },
+    {
+      "label": "裤子",
+      "accuracy": 97.0
+    },
+    {
+      "label": "套头衫",
+      "accuracy": 83.7
+    },
+    {
+      "label": "连衣裙",
+      "accuracy": 93.4
+    },
+    {
+      "label": "外套",
+      "accuracy": 74.2
+    },
+    {
+      "label": "凉鞋",
+      "accuracy": 96.0
+    },
+    {
+      "label": "衬衫",
+      "accuracy": 74.1
+    },
+    {
+      "label": "运动鞋",
+      "accuracy": 97.2
+    },
+    {
+      "label": "包",
+      "accuracy": 95.9
+    },
+    {
+      "label": "短靴",
+      "accuracy": 92.7
+    }
+  ],
+  "confusion_matrix": [
+    [
+      793,
+      0,
+      16,
+      42,
+      3,
+      1,
+      140,
+      0,
+      5,
+      0
+    ],
+    [
+      1,
+      970,
+      0,
+      23,
+      2,
+      0,
+      3,
+      0,
+      1,
+      0
+    ],
+    [
+      12,
+      2,
+      837,
+      18,
+      52,
+      0,
+      76,
+      0,
+      3,
+      0
+    ],
+    [
+      8,
+      9,
+      4,
+      934,
+      12,
+      0,
+      28,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      1,
+      125,
+      52,
+      742,
+      0,
+      80,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      960,
+      0,
+      23,
+      2,
+      14
+    ],
+    [
+      87,
+      1,
+      78,
+      36,
+      50,
+      0,
+      741,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      0,
+      972,
+      0,
+      11
+    ],
+    [
+      5,
+      0,
+      3,
+      9,
+      3,
+      3,
+      12,
+      6,
+      959,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      61,
+      0,
+      927
+    ]
+  ]
+}

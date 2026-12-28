@@ -1,0 +1,39 @@
+使用设备: cpu
+SimpleNN(
+  (flatten): Flatten(start_dim=1, end_dim=-1)
+  (fc1): Linear(in_features=784, out_features=128, bias=True)
+  (relu): ReLU()
+  (fc2): Linear(in_features=128, out_features=64, bias=True)
+  (fc3): Linear(in_features=64, out_features=10, bias=True)
+)
+Epoch [1/3], Step [100/938], Loss: 1.0905
+Epoch [1/3], Step [200/938], Loss: 0.5802
+Epoch [1/3], Step [300/938], Loss: 0.5187
+Epoch [1/3], Step [400/938], Loss: 0.5002
+Epoch [1/3], Step [500/938], Loss: 0.4508
+Epoch [1/3], Step [600/938], Loss: 0.4253
+Epoch [1/3], Step [700/938], Loss: 0.4231
+Epoch [1/3], Step [800/938], Loss: 0.4397
+Epoch [1/3], Step [900/938], Loss: 0.4162
+Epoch [2/3], Step [100/938], Loss: 0.3809
+Epoch [2/3], Step [200/938], Loss: 0.3782
+Epoch [2/3], Step [300/938], Loss: 0.3917
+Epoch [2/3], Step [400/938], Loss: 0.3646
+Epoch [2/3], Step [500/938], Loss: 0.3735
+Epoch [2/3], Step [600/938], Loss: 0.3615
+Epoch [2/3], Step [700/938], Loss: 0.3562
+Epoch [2/3], Step [800/938], Loss: 0.3723
+Epoch [2/3], Step [900/938], Loss: 0.3613
+Epoch [3/3], Step [100/938], Loss: 0.3240
+Epoch [3/3], Step [200/938], Loss: 0.3446
+Epoch [3/3], Step [300/938], Loss: 0.3296
+Epoch [3/3], Step [400/938], Loss: 0.3407
+Epoch [3/3], Step [500/938], Loss: 0.3290
+Epoch [3/3], Step [600/938], Loss: 0.3292
+Epoch [3/3], Step [700/938], Loss: 0.3289
+Epoch [3/3], Step [800/938], Loss: 0.3317
+Epoch [3/3], Step [900/938], Loss: 0.3331
+训练完成!
+测试集准确率: 87.33%
+测试集准确率: 87.33%
+重新加载后的准确率: 87.33%
