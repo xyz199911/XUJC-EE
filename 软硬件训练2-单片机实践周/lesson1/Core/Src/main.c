@@ -82,7 +82,7 @@ typedef struct
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 /*------------------- 个人信息（开机界面，改这里即可） -------------------*/
-#define STUDENT_ID        "EIE24010"
+#define STUDENT_ID        "EIE24xxx"
 #define STUDENT_GRADE     "2024"
 
 /*------------------- 温控阈值（℃，严格对应大作业要求） -------------------*/

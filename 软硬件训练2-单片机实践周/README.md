@@ -8,6 +8,11 @@
  |--------|------|
 | lesson1/ | STM32温控系统（OLED显示温度与自定义信息、手动/自动模式切换、定时采样、串口通信控制OLED、PWM风扇调速、蜂鸣器警报、蓝牙WiFi预留等） |
 
+ ## 说明
+
+ - 源码 `lesson1/Core/Src/main.c` 及备份 `_backup/main.c.before-refactor-20260910.c` 中的学号已改为占位符 `EIE24xxx`（年级保留 2024）。
+ - `单片机实践工程.zip` 已瘦身：剔除 MDK-ARM 编译中间产物（.o/.d/.crf/.axf 等）、Keil 界面配置（uvguix）、startup .lst 以及 128x64 取字软件，只保留 Core、Drivers 与 MDK-ARM 工程文件，大小由 9.21 MB 降到 0.56 MB。
+
  ## 📌 重点看这里
 
 | 类别 | 内容 |

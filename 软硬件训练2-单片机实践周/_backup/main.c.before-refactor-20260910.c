@@ -188,7 +188,7 @@ static void ShowBootScreen(void)
     OLED_Display_Char_16X16(0, 0, CHAR_XUE);
     OLED_Display_Char_16X16(0, 16, CHAR_HAO);
     OLED_Display_String_8X16(0, 32, (uint8_t*)":");
-    OLED_Display_String_8X16(0, 40, (uint8_t*)"EIE24010");
+    OLED_Display_String_8X16(0, 40, (uint8_t*)"EIE24xxx");
 
     /* ÐÕÃû */
     OLED_Display_Char_16X16(2, 0, CHAR_XING);
