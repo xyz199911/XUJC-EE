@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3B0F7A1C-4E2D-4A6B-9C3E-1D5F7A2B8C90}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>HouseAgentSystem</RootNamespace>
+    <AssemblyName>HouseAgentSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DBL\DBHelper.cs" />
+    <Compile Include="DBL\DbInitializer.cs" />
+    <Compile Include="Model\Entities.cs" />
+    <Compile Include="Model\Schema.cs" />
+    <Compile Include="Model\Session.cs" />
+    <Compile Include="BLL\KeywordSearch.cs" />
+    <Compile Include="BLL\UserService.cs" />
+    <Compile Include="BLL\HouseService.cs" />
+    <Compile Include="BLL\CustomerService.cs" />
+    <Compile Include="BLL\VisitRecordService.cs" />
+    <Compile Include="BLL\ContractService.cs" />
+    <Compile Include="BLL\FollowRecordService.cs" />
+    <Compile Include="BLL\SysLogService.cs" />
+    <Compile Include="UI\Values.cs" />
+    <Compile Include="UI\UiTheme.cs" />
+    <Compile Include="UI\ListFormBase.cs" />
+    <Compile Include="UI\EditDialog.cs" />
+    <Compile Include="UI\FrmLogin.cs" />
+    <Compile Include="UI\FrmMain.cs" />
+    <Compile Include="UI\FrmHouse.cs" />
+    <Compile Include="UI\FrmCustomer.cs" />
+    <Compile Include="UI\FrmVisitRecord.cs" />
+    <Compile Include="UI\FrmContract.cs" />
+    <Compile Include="UI\FrmFollowRecord.cs" />
+    <Compile Include="UI\FrmUser.cs" />
+    <Compile Include="UI\FrmSysLog.cs" />
+    <Compile Include="UI\FrmHouseSearch.cs" />
+    <Compile Include="UI\FrmStats.cs" />
+    <Compile Include="UI\AppIcons.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="HouseAgentDB.sql">
+      <LogicalName>HouseAgentSystem.HouseAgentDB.sql</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\*.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
