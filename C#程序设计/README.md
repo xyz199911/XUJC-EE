@@ -7,6 +7,7 @@
 | 文件 / 文件夹 | 说明 |
 |------|------|
 | 记事本.zip | 记事本小程序（WinForms 源码，含 .sln、窗体设计代码与资源文件；已剔除 obj、.vs、bin 等构建产物和 *.user 文件，只保留源码） |
+| C#.zip | 串口调试助手（C# WinForms 串口通信小程序源码；解压后为 `SP/` 目录，包含 `Form1.cs`、`Form1.Designer.cs`、`Form1.resx`、`Program.cs`、`App.config`、`SP.csproj`、`SP.slnx` 和 `Properties/` 配置；已剔除 `bin`、`obj`、`.vs` 等构建产物） |
 | 学生管理系统.rar | 学生管理系统课程设计压缩包 |
 | 期末课设/房屋中介管理系统/ | 期末课设「房屋中介管理系统」项目源码（VS2022 + C# WinForms + SQL Server LocalDB，未压缩，双击 `HouseAgentSystem.sln` 即可用 Visual Studio 打开运行；已剔除 bin、obj、.vs 等构建产物，使用说明见目录内 `使用说明.md`） |
 | 期末课设/项目5房屋中介管理系统.pptx | 期末课设汇报 PPT（文档作者属性已清除） |
@@ -17,6 +18,7 @@
 
 - 已脱敏：压缩包内已无本机绝对路径与本机用户名；PPT 的文档作者、最后修改者属性已清除。
 - `记事本.zip` 仅保留源码与工程文件，解压后可用 Visual Studio 直接打开 `记事本/notepad/notepad.sln`。
+- `C#.zip` 解压后用支持 `.slnx` 的 Visual Studio 打开 `SP/SP.slnx` 即可加载工程；源码包含串口刷新、打开/关闭、发送/接收、历史记录和自动发送等功能，已剔除构建产物。
 - `期末课设/房屋中介管理系统/` 为未压缩的完整源码目录（含 Resources 图标），不含本机绝对路径与用户名，首次运行自动建库并写入演示数据。
 - `学生管理系统.rar` 为原始压缩包，未解包核对。
 
