@@ -7,6 +7,7 @@
 | 文件 / 文件夹 | 说明 |
 |------|------|
 | 记事本.zip | 记事本小程序（WinForms 源码，含 .sln、窗体设计代码与资源文件；已剔除 obj、.vs、bin 等构建产物和 *.user 文件，只保留源码） |
+| C#.zip | 串口调试助手（WinForms 源码，含 .slnx、窗体设计代码与资源文件；已剔除 obj、.vs、bin 等构建产物） |
 | 学生管理系统.rar | 学生管理系统课程设计压缩包 |
 | 期末课设/房屋中介管理系统/ | 期末课设「房屋中介管理系统」项目源码（VS2022 + C# WinForms + SQL Server LocalDB，未压缩，双击 `HouseAgentSystem.sln` 即可用 Visual Studio 打开运行；已剔除 bin、obj、.vs 等构建产物，使用说明见目录内 `使用说明.md`） |
 | 期末课设/项目5房屋中介管理系统.pptx | 期末课设汇报 PPT（文档作者属性已清除） |
